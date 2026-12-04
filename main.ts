@@ -5,7 +5,7 @@
 // single *.in file in MAKEFUN_INPUT_DIR (default /input) and writes
 // {"ranked": [ids]} to the matching *.out file in MAKEFUN_OUTPUT_DIR
 // (default /output). Only games under 25,000 total visits may be ranked, at
-// most 10 of them, likeliest first; an empty list is a valid answer.
+// most 8 of them, likeliest first; an empty list is a valid answer.
 //
 // How it ranks (fitted on the kit's 12 public practice snapshots, whose
 // outcomes are known): a game breaks out when its daily visits keep growing
