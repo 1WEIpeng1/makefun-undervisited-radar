@@ -68,9 +68,11 @@ const EMIT_ABOVE = 8.5; // only games scoring above this are emitted;
 const MAX_PICKS = 8; // at most 10 allowed; 8 keeps quiet weeks from diluting
 
 // ---- helpers ----
+// A finite number, or the fallback when the field is missing, null, a
+// string, NaN or infinite — snapshots with ragged fields must not crash
+// the run or poison a score with NaN.
 function num(v, fallback) {
-  const n = typeof v === 'number' && Number.isFinite(v) ? v : fallback;
-  return n;
+  return typeof v === 'number' && Number.isFinite(v) ? v : fallback;
 }
 
 function medianOf(values) {
